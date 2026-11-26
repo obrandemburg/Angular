@@ -4,10 +4,10 @@ import { ParentDataComponent } from './components/parent-data-component/parent-d
 import { Directives } from './components/directives/directives';
 import { IfRender } from './components/if-render/if-render';
 import { Eventos } from './components/eventos/eventos';
-import { Emitter } from './components/emitter/emitter';
+import { ChangeState } from "./components/change-state/change-state"
 
 @Component({
-  imports: [FirstComponent, ParentDataComponent, Directives, IfRender, Eventos, Emitter],
+  imports: [FirstComponent, ParentDataComponent, Directives, IfRender, Eventos, ChangeState],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',

@@ -1,16 +1,16 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { ChangeNumber } from './change-number';
+import { ChangeState } from './change-state';
 
-describe('ChangeNumber', () => {
-  let component: ChangeNumber;
-  let fixture: ComponentFixture<ChangeNumber>;
+describe('ChangeState', () => {
+  let component: ChangeState;
+  let fixture: ComponentFixture<ChangeState>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [ChangeNumber],
+      imports: [ChangeState],
     }).compileComponents();
 
-    fixture = TestBed.createComponent(ChangeNumber);
+    fixture = TestBed.createComponent(ChangeState);
     component = fixture.componentInstance;
     await fixture.whenStable();
   });

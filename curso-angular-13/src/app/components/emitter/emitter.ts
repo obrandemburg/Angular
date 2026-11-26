@@ -1,17 +1,22 @@
-import { Component } from '@angular/core';
-import { ChangeNumber } from '../change-number/change-number';
+import { Component, Output, EventEmitter } from '@angular/core';
 
 @Component({
-  imports: [ChangeNumber],
   selector: 'app-emitter',
   styleUrl: './emitter.css',
   templateUrl: './emitter.html',
 })
 export class Emitter {
-  numero : number = 0;
 
-  onChangeNumber() {
-    this.numero = Math.floor(Math.random() * 10);
+  @Output() mudarNumero = new EventEmitter<void>();
+
+  @Output() mudarEstado = new EventEmitter<void>();
+
+  funcaoMudarNumero(){
+    this.mudarNumero.emit();
+  }
+
+  funcaoMudarEstado(){
+    this.mudarEstado.emit();
   }
 
 }

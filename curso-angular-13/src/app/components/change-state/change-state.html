@@ -1,0 +1,8 @@
+<div class = "class">
+    <h1>O número atual é: {{numero}}</h1>
+    <h1>O estado atual é: {{estado}}</h1>
+    <app-emitter
+        (mudarNumero)="trocarNumero()"
+        (mudarEstado)="trocarEstado()"
+    ></app-emitter>
+</div>
