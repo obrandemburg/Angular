@@ -5,9 +5,10 @@ import { Directives } from './components/directives/directives';
 import { IfRender } from './components/if-render/if-render';
 import { Eventos } from './components/eventos/eventos';
 import { ChangeState } from "./components/change-state/change-state"
+import { ListRender } from "./components/list-render/list-render"
 
 @Component({
-  imports: [FirstComponent, ParentDataComponent, Directives, IfRender, Eventos, ChangeState],
+  imports: [FirstComponent, ParentDataComponent, Directives, IfRender, Eventos, ChangeState, ListRender],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
