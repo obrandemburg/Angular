@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import type { Animal } from '../../Animal';
 
 @Component({
   imports: [],
@@ -7,13 +8,11 @@ import { Component } from '@angular/core';
   templateUrl: './list-render.html',
 })
 export class ListRender {
-  animals = [
-    {name: "Kiara", type: "Cachorro"},
-    {name: "Nina", type: "Cachorro"},
-    {name: "Princesa", type: "Gato"},
-    {name: "Tacinha", type: "Gato"},
-    {name: "Pipoca", type: "Gato"}
+  animals: Animal[] = [
+    { name: 'Kiara', type: 'Cachorro', cor: "Preto e branco" },
+    { name: 'Nina', type: 'Cachorro', cor: "Marrom" },
+    { name: 'Princesa', type: 'Gato', cor: "Branco e preto" },
+    { name: 'Tacinha', type: 'Gato', cor: "Laranja" },
+    { name: 'Pipoca', type: 'Gato', cor: "Marrom" },
   ];
-
-
 }
