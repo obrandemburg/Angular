@@ -1,7 +1,8 @@
 <div class="class">
     <ul>
         @for (animal of animals; track animal){
-            <li>Nome: {{animal.name}} - Tipo: {{animal.type}} - Cor: {{animal.cor}}</li>
+            <li>Nome: {{animal.name}} - Tipo: {{animal.type}} @if(CorVisivel){- Cor: {{animal.cor}}}</li>
         }
     </ul>
+    <button (click)="toogleCor()">Mostrar a cor</button>
 </div>

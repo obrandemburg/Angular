@@ -15,4 +15,11 @@ export class ListRender {
     { name: 'Tacinha', type: 'Gato', cor: "Laranja" },
     { name: 'Pipoca', type: 'Gato', cor: "Marrom" },
   ];
+
+  CorVisivel : boolean = false;
+
+  toogleCor(){
+    this.CorVisivel = !this.CorVisivel;
+  }
+
 }
