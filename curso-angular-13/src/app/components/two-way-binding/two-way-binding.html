@@ -1,0 +1,18 @@
+<div class="class">
+    <h2>two-way-binding</h2>
+
+    <form>
+        <input
+            type="text"
+            [(ngModel)]="name"
+            name="name"
+            placeholder="Digite o seu nome"
+        />
+
+        <input type="submit" value="Enviar" />
+    </form>
+
+    @if (name != '') {
+    <p>Nome digitado: {{ name }}</p>
+    }
+</div>

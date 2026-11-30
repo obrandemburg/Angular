@@ -7,9 +7,10 @@ import { Eventos } from './components/eventos/eventos';
 import { ChangeState } from "./components/change-state/change-state"
 import { ListRender } from "./components/list-render/list-render"
 import { Pipes } from './components/pipes/pipes';
+import { TwoWayBinding } from './components/two-way-binding/two-way-binding';
 
 @Component({
-  imports: [FirstComponent, ParentDataComponent, Directives, IfRender, Eventos, ChangeState, ListRender, Pipes],
+  imports: [FirstComponent, ParentDataComponent, Directives, IfRender, Eventos, ChangeState, ListRender, Pipes, TwoWayBinding],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
