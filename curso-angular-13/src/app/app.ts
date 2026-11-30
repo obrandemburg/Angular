@@ -6,9 +6,10 @@ import { IfRender } from './components/if-render/if-render';
 import { Eventos } from './components/eventos/eventos';
 import { ChangeState } from "./components/change-state/change-state"
 import { ListRender } from "./components/list-render/list-render"
+import { Pipes } from './components/pipes/pipes';
 
 @Component({
-  imports: [FirstComponent, ParentDataComponent, Directives, IfRender, Eventos, ChangeState, ListRender],
+  imports: [FirstComponent, ParentDataComponent, Directives, IfRender, Eventos, ChangeState, ListRender, Pipes],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
